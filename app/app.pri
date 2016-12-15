@@ -1,6 +1,4 @@
 TEMPLATE = app
-TARGET = controls
-QT = quick quickcontrols2
 
 load(configure)
 qtCompileTest(libhomescreen)
@@ -11,9 +9,4 @@ config_libhomescreen {
     DEFINES += HAVE_LIBHOMESCREEN
 }
 
-SOURCES = main.cpp
-
-RESOURCES += \
-    controls.qrc \
-    images/images.qrc
-
+DESTDIR = $${OUT_PWD}/../package/root/bin
